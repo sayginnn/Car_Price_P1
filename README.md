@@ -53,7 +53,13 @@ Python · NumPy · Pandas · Matplotlib
 - Validate the from-scratch model against scikit-learn's `LinearRegression`
 - Add R², MAE and residual analysis for formal evaluation
 
+## Repository history
+
+This is the single, canonical repository for the car-price regression study.
+Three earlier fragments — `car-price-ml-colab`, `car-price-one-variable` and the private
+`Car_Price` working area — have been archived; their content lives here.
+
 ## Author
 
-**Sena Saygın Şenyüz** — Industrial Engineer & Data Analyst | ECBA® Certified
-Production planning background applied to data science.
+**Sena Saygın Şenyüz** — Industrial Engineer · AI &amp; Business Analysis for Manufacturing
+[senasayginsenyuz.com](https://senasayginsenyuz.github.io) · ECBA® certified
